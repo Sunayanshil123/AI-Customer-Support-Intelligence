@@ -1,0 +1,31 @@
+text,intent
+My package has not arrived yet,delivery_issue
+Where is my order,delivery_issue
+My delivery is late,delivery_issue
+The tracking says delivered but I did not receive it,delivery_issue
+I need help locating my shipment,delivery_issue
+My order still has not arrived,delivery_issue
+The courier missed the delivery,delivery_issue
+When will my package arrive,delivery_issue
+My item arrived broken,damaged_product
+The product was damaged in transit,damaged_product
+I received a broken item,damaged_product
+The box was damaged and the product is unusable,damaged_product
+I want a refund,refund_request
+How can I get my money back,refund_request
+Please refund this order,refund_request
+I need to return this product for a refund,refund_request
+Why was I charged twice,payment_issue
+My payment failed,payment_issue
+The card was charged but the order failed,payment_issue
+I have a problem with my payment,payment_issue
+Please cancel my order,cancellation
+I want to cancel the purchase,cancellation
+Can you stop this order,cancellation
+I need to cancel before it ships,cancellation
+What are the dimensions of this product,product_question
+Does this product come in another size,product_question
+Tell me more about this item,product_question
+What colors are available,product_question
+Is this product compatible with my device,product_question
+What is the warranty for this product,product_question

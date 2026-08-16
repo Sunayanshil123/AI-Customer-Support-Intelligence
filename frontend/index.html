@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SupportIQ — AI Customer Support</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<aside class="sidebar">
+  <div class="brand"><span class="logo">AI</span><div><b>SupportIQ</b><small>E-Commerce Intelligence</small></div></div>
+  <nav><a class="active">Dashboard</a><a>AI Ticket Analyzer</a><a>Analytics</a><a>Model Health</a></nav>
+  <div class="sidefoot">ML Pipeline<br><b>TF-IDF + Logistic Regression</b></div>
+</aside>
+
+<main>
+<header>
+  <div>
+    <small>AI / ML PORTFOLIO PROJECT</small>
+    <h1>Customer Support Intelligence</h1>
+    <p>Classify, prioritize and route e-commerce support tickets with machine learning.</p>
+  </div>
+  <div class="status"><i></i> API READY</div>
+</header>
+
+<section class="cards">
+  <div><small>MODEL</small><b>Logistic Regression</b></div>
+  <div><small>FEATURES</small><b>TF-IDF n-grams</b></div>
+  <div><small>ENDPOINT</small><b>/predict</b></div>
+  <div><small>CLASSES</small><b>6 intents</b></div>
+</section>
+
+<section class="grid">
+  <div class="panel">
+    <h2>Analyze a Ticket</h2>
+    <label>FastAPI endpoint</label>
+    <input id="url" value="http://127.0.0.1:8000/predict">
+    <label>Customer message</label>
+    <textarea id="msg">My order has not arrived and I need it urgently</textarea>
+    <div class="chips">
+      <button onclick="ex('My order has not arrived and I need it urgently')">Delivery</button>
+      <button onclick="ex('The product arrived broken and I want a replacement')">Damaged</button>
+      <button onclick="ex('I want a refund for this purchase')">Refund</button>
+    </div>
+    <button id="go" class="primary" onclick="predict()">Analyze with AI →</button>
+    <p id="status">Ready.</p>
+  </div>
+
+  <div class="panel">
+    <div class="head">
+      <div><h2>AI Decision</h2><small>Real response from your ML API</small></div>
+      <span id="badge">WAITING</span>
+    </div>
+
+    <div id="empty" class="empty">Enter a ticket and run the model.</div>
+
+    <div id="out" class="hidden">
+      <div class="metrics">
+        <div><small>INTENT</small><b id="intent">—</b></div>
+        <div><small>PRIORITY</small><b id="priority">—</b></div>
+        <div><small>SENTIMENT</small><b id="sentiment">—</b></div>
+        <div><small>CONFIDENCE</small><b id="conf">—</b></div>
+      </div>
+      <div class="bar"><i id="bar"></i></div>
+      <div class="action"><small>RECOMMENDED ACTION</small><b id="action">—</b></div>
+      <details><summary>Raw API response</summary><pre id="raw"></pre></details>
+    </div>
+  </div>
+</section>
+
+<section class="panel">
+  <div class="head"><h2>Project Architecture</h2><span>END-TO-END ML</span></div>
+  <div class="flow">
+    <div>Customer<br>Ticket</div><strong>→</strong>
+    <div>TF-IDF<br>Features</div><strong>→</strong>
+    <div>Logistic<br>Regression</div><strong>→</strong>
+    <div>Intent +<br>Confidence</div><strong>→</strong>
+    <div>Priority +<br>Action</div>
+  </div>
+</section>
+
+<footer>Portfolio project · FastAPI · scikit-learn · Python</footer>
+<script src="app.js"></script>
+</main>
+</body>
+</html>
